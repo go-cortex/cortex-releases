@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "edge",
-  "version": "1.2.7",
-  "build": 7,
-  "commit": "ad848758bea923894cbd5c9d6d37de52c84d1a3e",
-  "publishedAt": "2026-11-30T18:24:39.022Z",
+  "version": "1.3.0",
+  "build": 2,
+  "commit": "a5804d462b3c8ebaff686843402e650238d16979",
+  "publishedAt": "2026-12-09T17:22:52.335Z",
   "images": {
-    "runtime": "ghcr.io/go-cortex/cortex-runtime@sha256:a069fc616d17c5976e3df30dad8057604d50311adb0c0f393b7b38ca6e7eeefe",
-    "operator": "ghcr.io/go-cortex/cortex-workspace-operator@sha256:f0428d442b4d4048df015dc777eb168267dcbd5c1208b447ba4a856e394b48db"
+    "runtime": "ghcr.io/go-cortex/cortex-runtime@sha256:abfd7bf9b691e5939c7feae6401e9f835a8efce457c3c767c1d942c839f67158",
+    "operator": "ghcr.io/go-cortex/cortex-workspace-operator@sha256:b556be8cdb42a9fcfca3ddf1e38fd9545aa073663ef3acc3c4e275f4ccbf0d1e"
   },
   "chart": {
     "ref": "oci://ghcr.io/go-cortex/charts/cortex-platform",
-    "version": "0.1.25"
+    "version": "0.1.27"
   },
   "convex": {
     "deploy": true

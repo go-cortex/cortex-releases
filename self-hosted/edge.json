@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "edge",
   "version": "1.3.0",
-  "build": 3,
-  "commit": "49bbe127db8645188cb89223d22e2e82f36bee2e",
-  "publishedAt": "2026-12-10T17:48:50.687Z",
+  "build": 4,
+  "commit": "99ac420d606039c5993258de2fe29932b07df4d0",
+  "publishedAt": "2026-12-10T18:07:53.560Z",
   "images": {
-    "runtime": "ghcr.io/go-cortex/cortex-runtime@sha256:28682df96fa579367b44cbb5a3b80636680a3170b0af41f7e73a034cf003b0e7",
-    "operator": "ghcr.io/go-cortex/cortex-workspace-operator@sha256:5836f2349c157c6748f17f6741552786875d127cdff6702e3a75d0e92e9d0d5b"
+    "runtime": "ghcr.io/go-cortex/cortex-runtime@sha256:edbe1c05954252e73635a8a5d4e9bb9de935323e47cd1fd700cb89b6a0d873fa",
+    "operator": "ghcr.io/go-cortex/cortex-workspace-operator@sha256:a5ba4453b88131cfd0ede787698ce101e4a3843858467a627cbe68ae869ed456"
   },
   "chart": {
     "ref": "oci://ghcr.io/go-cortex/charts/cortex-platform",

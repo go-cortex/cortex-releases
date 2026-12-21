@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "channel": "edge",
+  "version": "1.3.2",
+  "build": 1,
+  "commit": "15acf873fe163b8b9a2046685bee44b0bcaf9adf",
+  "publishedAt": "2026-12-21T22:21:33.393Z",
+  "images": {
+    "runtime": "ghcr.io/go-cortex/cortex-runtime@sha256:b266a4151bd91944473aac6263e45cb7ec1f88a61b962b2b5e0fa3109cfb65c8",
+    "operator": "ghcr.io/go-cortex/cortex-workspace-operator@sha256:c8d749385e926f3df9dc91f5ced854961b63e3336f00aef9017dd1816fb161e0"
+  },
+  "chart": {
+    "ref": "oci://ghcr.io/go-cortex/charts/cortex-platform",
+    "version": "0.1.27"
+  },
+  "convex": {
+    "deploy": true
+  },
+  "minCortexctl": "0.1.0",
+  "notesUrl": "https://gocortex.app/releases",
+  "cortexctl": {
+    "version": "0.1.2",
+    "url": "https://github.com/go-cortex/cortex-releases/releases/download/cortexctl-v0.1.2/cortexctl-linux-amd64"
+  }
+}
